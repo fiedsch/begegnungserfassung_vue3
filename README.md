@@ -1,4 +1,11 @@
-# .
+# begegnungserfassung_vue3
+
+## What is it?
+
+Vue application for https://github.com/fiedsch/contao-ligaverwaltung-bundle (Contao Backend data entry).
+It is the Vue 3 version of https://github.com/fiedsch/begegnungserfassung.
+
+## Setup
 
 This template should help get you started developing with Vue 3 in Vite.
 
